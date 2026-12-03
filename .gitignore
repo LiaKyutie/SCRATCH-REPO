@@ -1,0 +1,4 @@
+node_modules/
+agritracepay.db
+agritracepay.db-*
+.env
